@@ -1,0 +1,21 @@
+Godot Engine v4.4.stable.official.4c311cbee - https://godotengine.org
+
+PASS  01_tracks_load  tracks=3 errors=[]
+FAIL  02_initial_landing  y=0.000 on_floor=false
+FAIL  03_jump_height_formula  height=0.00 expected=81.00 rel=1.000
+FAIL  04_double_jump_once  jumps_left=2 vy2=0.0 vy3=0.0
+FAIL  05_dash_cooldown  started=false cd=0.00 blocked=true again=false
+FAIL  06_no_penetration  finished=false overlaps=0 steps=4000
+FAIL  07_checkpoint_respawn  respawn_point=(0.0,0.0) after_respawn=(905.0,0.0)
+FAIL  08_timer_accumulates  race_time=0.0000
+FAIL  09_coin_count  coins_taken=0
+FAIL  10_state_machine  idle=idle run=idle jump=idle slide=idle
+FAIL  11_deterministic_run  t1=0.0000 t2=0.0000
+PASS  12_pause_stops_timer  before=0.0000 after=0.0000
+FAIL  13_slide_height  normal=44.0 slide=44.0
+PASS  14_ghost_replay  samples=20 t=0.50 x=150.0
+PASS  15_best_time_persist  readback=12.34
+PASS  16_input_actions  actions=11
+FAIL  17_goal_finish  finished=false x=0.0 goal=2400.0 time=0.000
+FAIL  18_autopilot_coins  coins=0 deaths=0
+RESULT: 5 PASS / 13 FAIL

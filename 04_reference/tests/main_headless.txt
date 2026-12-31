@@ -1,0 +1,6 @@
+cmd: godot --headless --path 04_reference --quit-after 90
+rc: 0
+stdout: Godot Engine v4.4.stable.official.4c311cbee - https://godotengine.org
+
+
+stderr: 
